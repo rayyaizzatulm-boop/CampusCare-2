@@ -1,0 +1,6 @@
+{
+  "name": "CampusCare — Layanan Feedback Konseling",
+  "description": "Prototipe web CampusCare untuk alur Memberikan Feedback Layanan Konseling bagi mahasiswa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
